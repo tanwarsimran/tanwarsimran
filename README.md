@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Simran 👋
 
-<!--
-**tanwarsimran/tanwarsimran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend Developer (React)  
+🎓 BTech CSE (Data Science)  
+🚀 Building real-world projects  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- HTML, CSS, JavaScript
+- React
+- Python, SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+- 🚗 Vehicle Detection System (OpenCV)
+- 🏥 Clinic Appointment System
+- ✅ Todo App
+- 🔐 Password Generator
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/simran-tanwar-7a7310326
